@@ -1,16 +1,87 @@
-## Hi there 👋
 
-<!--
-**shukla-chakraborty/shukla-chakraborty** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi, I'm Shukla Chakraborty</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">
+Electronics Engineer | FPGA & RTL Design | Embedded Systems
+</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+MSc Electronics Engineering<br>
+Linköping University, Sweden
+</p>
+
+---
+
+## About Me
+
+I am a Master's student in Electronics Engineering at Linköping University, Sweden, with an interest in digital hardware design, embedded systems, and signal processing.
+
+My academic and engineering work focuses on developing, implementing, and verifying hardware and software solutions for practical engineering applications.
+
+## Technical Skills
+
+### Hardware Design & Programming
+
+![Verilog](https://img.shields.io/badge/Verilog-00599C?style=for-the-badge)
+![FPGA](https://img.shields.io/badge/FPGA-0078D4?style=for-the-badge)
+![RTL Design](https://img.shields.io/badge/RTL_Design-6A0DAD?style=for-the-badge)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+### Engineering Tools
+
+![MATLAB](https://img.shields.io/badge/MATLAB-E16737?style=for-the-badge)
+![Simulink](https://img.shields.io/badge/Simulink-0076A8?style=for-the-badge)
+![Vivado](https://img.shields.io/badge/Xilinx_Vivado-E01F27?style=for-the-badge)
+![ModelSim](https://img.shields.io/badge/ModelSim-008080?style=for-the-badge)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
+
+## Engineering Interests
+
+- FPGA and ASIC Design
+- Digital Integrated Circuits
+- RTL Design and Verification
+- Digital Signal Processing
+- Embedded and Real-Time Systems
+- Wireless Communication Systems
+- Power Electronics
+
+## Selected Engineering Projects
+
+### Single-Pin FM Transmitter on FPGA
+- Stereo audio processing and MPX generation
+- FIR interpolation and fixed-point signal processing
+- FPGA implementation using Verilog and Vivado
+- FM modulation and Delta-Sigma modulation (in progress)
+
+### Digital ALU and DSP Processor Design
+- Arithmetic Logic Unit design using Verilog
+- Datapath and control logic
+- Hardware optimization and functional verification
+- Processor pipeline architecture
+
+### Real-Time Rescue Robot
+- Embedded C programming
+- Real-time task scheduling
+- Raspberry Pi-based robot control
+- Sensor integration and communication
+
+Project documentation and repositories will be added progressively.
+
+## Education
+
+**MSc in Electronics Engineering**  
+Linköping University, Sweden
+
+## Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shukla-chakraborty-183842347/)
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shuklachakraborty45@gmail.com)
+
+---
+
+<p align="center">
+Passionate about digital hardware, embedded intelligence and innovative engineering solutions.
+</p>
