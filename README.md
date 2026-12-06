@@ -67,6 +67,15 @@ My academic and engineering work focuses on developing, implementing, and verify
 - Raspberry Pi-based robot control
 - Sensor integration and communication
 
+### [OFDM-Based Communication System](https://github.com/shukla-chakraborty/OFDM-Based-Communication-System)
+
+- MATLAB-based digital communication system
+- QAM modulation and Hamming error correction
+- CP-OFDM transmitter and receiver
+- AWGN and Rayleigh fading channel analysis
+- Zero-Forcing equalization and BER analysis
+- Full technical report and simulation results
+
 Project documentation and repositories will be added progressively.
 
 ## Education
