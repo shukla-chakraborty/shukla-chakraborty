@@ -76,7 +76,14 @@ My academic and engineering work focuses on developing, implementing, and verify
 - Zero-Forcing equalization and BER analysis
 - Full technical report and simulation results
 
-Project documentation and repositories will be added progressively.
+### [Cache Memory Architecture and Performance Optimization](https://github.com/shukla-chakraborty/Cache-Memory-Architecture-and-Optimization)
+
+- Cache architecture and memory hierarchy analysis
+- Direct-mapped and set-associative cache evaluation
+- SimpleScalar simulation and MATLAB visualization
+- Cache miss ratio and memory locality analysis
+- Cost-based cache configuration optimization
+
 
 ## Education
 
