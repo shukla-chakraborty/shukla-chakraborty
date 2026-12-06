@@ -84,6 +84,14 @@ My academic and engineering work focuses on developing, implementing, and verify
 - Cache miss ratio and memory locality analysis
 - Cost-based cache configuration optimization
 
+### [Instruction Pipelining and Branch Prediction](https://github.com/shukla-chakraborty/Instruction-Pipelining-and-Branch-Prediction)
+
+- Processor pipeline architecture and instruction execution
+- Pipeline timing and branch misprediction analysis
+- Static, bimodal, two-level and combined branch prediction
+- SimpleScalar simulation and processor performance evaluation
+- Prediction accuracy, IPC and speed-up analysis
+
 
 ## Education
 
