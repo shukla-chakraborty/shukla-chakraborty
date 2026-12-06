@@ -48,50 +48,27 @@ My academic and engineering work focuses on developing, implementing, and verify
 - Power Electronics
 
 ## Selected Engineering Projects
+### FPGA & Digital Hardware Design
 
-### Single-Pin FM Transmitter on FPGA
-- Stereo audio processing and MPX generation
-- FIR interpolation and fixed-point signal processing
-- FPGA implementation using Verilog and Vivado
-- FM modulation and Delta-Sigma modulation (in progress)
+- **Single-Pin FM Transmitter on FPGA (Ongoing)** — Stereo audio processing, FIR interpolation, MPX modulation and digital signal processing using MATLAB, Simulink, Verilog, Vivado and PYNQ-Z2.
 
-### Digital ALU and DSP Processor Design
-- Arithmetic Logic Unit design using Verilog
-- Datapath and control logic
-- Hardware optimization and functional verification
-- Processor pipeline architecture
+### Computer Architecture & Processor Design
 
-### Real-Time Rescue Robot
-- Embedded C programming
-- Real-time task scheduling
-- Raspberry Pi-based robot control
-- Sensor integration and communication
+- **VLIW Processor Architecture Optimization** — Instruction scheduling, dependency analysis, hardware resource optimization and cost-performance evaluation.
+- **Superscalar Processor Performance Analysis** — Instruction-level parallelism, functional unit configuration and IPC optimization.
+- **Instruction Pipelining and Branch Prediction** — Pipeline performance, branch prediction strategies and processor efficiency.
+- **Cache Memory Architecture and Optimization** — Cache configuration, miss-rate analysis and hardware cost optimization.
 
-### [OFDM-Based Communication System](https://github.com/shukla-chakraborty/OFDM-Based-Communication-System)
+### Embedded & Real-Time Systems
 
-- MATLAB-based digital communication system
-- QAM modulation and Hamming error correction
-- CP-OFDM transmitter and receiver
-- AWGN and Rayleigh fading channel analysis
-- Zero-Forcing equalization and BER analysis
-- Full technical report and simulation results
+- **Real-Time Rescue Robot System (Ongoing)** — Real-time task scheduling, sensor integration, RFID detection and UDP communication using C and Raspberry Pi.
+- **SystemC Traffic Light Controller** — Finite state machine design, concurrent processes and system-level modeling.
+- **MPARM Platform Design Space Exploration** — Multiprocessor architecture, energy consumption and performance optimization.
 
-### [Cache Memory Architecture and Performance Optimization](https://github.com/shukla-chakraborty/Cache-Memory-Architecture-and-Optimization)
+### Communication Systems & Formal Verification
 
-- Cache architecture and memory hierarchy analysis
-- Direct-mapped and set-associative cache evaluation
-- SimpleScalar simulation and MATLAB visualization
-- Cache miss ratio and memory locality analysis
-- Cost-based cache configuration optimization
-
-### [Instruction Pipelining and Branch Prediction](https://github.com/shukla-chakraborty/Instruction-Pipelining-and-Branch-Prediction)
-
-- Processor pipeline architecture and instruction execution
-- Pipeline timing and branch misprediction analysis
-- Static, bimodal, two-level and combined branch prediction
-- SimpleScalar simulation and processor performance evaluation
-- Prediction accuracy, IPC and speed-up analysis
-
+- **OFDM-Based Communication System** — MATLAB-based OFDM implementation, QAM modulation, channel coding and BER analysis.
+- **Formal Verification with UPPAAL** — Timed automata, safety properties, mutual exclusion and communication protocol verification.
 
 ## Education
 
